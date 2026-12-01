@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # Fedpromptly Terms of Service Scanner
 
 **Check the written rules before you act — then keep the receipt.**
