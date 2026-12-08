@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Muse-TOS&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Muse-TOS banner" />
 # Muse-TOS
 > Fedpromptly Terms of Service Scanner Check the written rules before you act — then keep the receipt. Fedpromptly is a local-first Terms of Service Scanner module plus a dark static landing site. It reads the Terms of Service Tracker's saved snapshots, compares one user-named action against the written rules,
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -22,6 +21,14 @@ Fedpromptly is a local-first Terms of Service Scanner module plus a dark static 
 [Open the local landing page](site/index.html) · [Read the scanner module](terms-of-service-tracker/scanner/README.md) · [See the setup guide](terms-of-service-tracker/scanner/docs/SCANNER-SETUP.md) · [View the scanner guide](site/scanner.html)
 
 ![Fedpromptly animated landing-page banner](site/assets/banner-signal.svg)
+
+## Diagrams
+
+![Four verdicts](images/verdict-model.png)
+
+![How one check runs](images/scan-flow.png)
+
+![What is in the package](images/repo-map.png)
 
 ## Why this exists
 
