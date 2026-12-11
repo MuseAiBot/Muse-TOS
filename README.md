@@ -1,5 +1,7 @@
 <div align="center">
 # Muse-TOS
+
+![Muse-TOS](assets/hero.svg)
 > Fedpromptly Terms of Service Scanner Check the written rules before you act — then keep the receipt. Fedpromptly is a local-first Terms of Service Scanner module plus a dark static landing site. It reads the Terms of Service Tracker's saved snapshots, compares one user-named action against the written rules,
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
